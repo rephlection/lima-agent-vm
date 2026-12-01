@@ -25,7 +25,8 @@ apt install -y \
     python3-pip \
     unzip \
     openssh-client \
-    ca-certificates
+    ca-certificates \
+		neovim
 
 apt install -y nftables
 
