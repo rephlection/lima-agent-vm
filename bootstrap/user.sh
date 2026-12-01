@@ -69,14 +69,6 @@ AGY_SHA256="97799abac91ba0b29b77598b62f903b866461da17680263a182fef2cb796ab0d"
     install -m 755 "$AGY_TMP_DIR/antigravity" "$HOME/.local/bin/agy"
 )
 
-# DOTFILES="$HOME/dotfiles"
-
-# for file in .zshrc ; do
-#     if [ -e "$HOME/$file" ] || [ -L "$HOME/$file" ]; then
-#         rm "$HOME/$file"
-#     fi
-# 
-#     ln -s "$DOTFILES/$file" "$HOME/$file"
-# done
+bash "$(dirname -- "${BASH_SOURCE[0]}")/link-agent-resources.sh"
 
 echo "Finished user provisioning"
