@@ -52,3 +52,7 @@ dns:
   - 8.8.8.8
   - 101.6.6.6
 
+portForwards:
+  - guestSocket: "/home/agent/docker.sock"
+    hostSocket: "{{.Home}}/.colima/default/docker.sock"
+    reverse: true
